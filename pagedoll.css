@@ -1,0 +1,14 @@
+
+#pagedoll {
+  position: fixed !important;
+  bottom: 10px !important;
+  right: 10px !important;
+  width: 200px;
+  height: 200px;
+  background-image: url("https://i.ibb.co/ycZk4ZY3/132577163-o-P0fj6-O8r-IGia-Ur.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  z-index: 99999;
+  pointer-events: none;
+}
